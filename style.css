@@ -22,3 +22,12 @@ h2 { font-family: Georgia,"Noto Naskh Arabic",serif; font-weight:400; font-size:
 .lp-photo { align-self:flex-start; }
 @media (prefers-reduced-motion: reduce) { .lp-btn { transition:none; } }
 @media (max-width:420px) { h1 { font-size:30px; } .page { padding-top:36px; } }
+
+.lp-podcast { margin-top:6px; display:flex; flex-direction:column; gap:10px; }
+.lp-podcast h3 { margin:0; font-family: Georgia,"Noto Naskh Arabic",serif; font-weight:400; font-size:17px; color:var(--ink); }
+.lp-icons { display:flex; gap:12px; flex-wrap:wrap; }
+.lp-pod { display:block; width:44px; height:44px; border-radius:50%; border:1px solid #d4a53f55; transition:transform .15s ease; }
+.lp-pod svg { display:block; width:100%; height:100%; }
+.lp-pod:hover { transform:translateY(-1px); }
+.lp-pod:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+@media (prefers-reduced-motion: reduce) { .lp-pod { transition:none; } }
